@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EnglishFlow</string>
+    <string name="cd_navigate_back">返回</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_movies">影视</string>
+    <string name="nav_reading">阅读</string>
+    <string name="nav_listening">听力</string>
+    <string name="nav_vocabulary">单词</string>
+    <string name="nav_my">我的</string>
+
+    <!-- Generic States -->
+    <string name="state_loading_default">正在加载本地数据…</string>
+    <string name="state_error_title">加载出现问题</string>
+    <string name="action_retry">重试</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_add">添加</string>
+    <string name="action_edit">编辑</string>
+    <string name="badge_in_development">开发中</string>
+    <string name="badge_phase_1">Phase 1 开发中</string>
+    <string name="badge_phase_2">Phase 2 开发中</string>
+    <string name="badge_phase_3">Phase 3 开发中</string>
+    <string name="badge_web_only">仅官方网页入口</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_title">EnglishFlow</string>
+    <string name="home_subtitle">以真实英语资源与可配置 AI 构建的个人学习空间</string>
+    <string name="home_today_study_label">今日学习时长</string>
+    <string name="home_daily_goal_label">每日目标 %1$d 分钟</string>
+    <string name="home_streak_label">连续学习</string>
+    <string name="home_streak_value">%1$d 天</string>
+    <string name="home_due_words_label">今日待复习</string>
+    <string name="home_due_words_value">%1$d 词</string>
+    <string name="home_vocab_total">本地词库 %1$d 词</string>
+    <string name="home_progress_label">今日目标进度 %1$d%%</string>
+    <string name="home_quick_actions">快捷功能入口</string>
+    <string name="home_quick_ai_tutor">AI 导师</string>
+    <string name="home_quick_ai_config">AI 服务配置</string>
+    <string name="home_quick_statistics">学习统计</string>
+    <string name="home_quick_sources">内容源目录</string>
+    <string name="home_recent_contents">最近学习内容</string>
+    <string name="home_recent_sessions">最近学习记录</string>
+    <string name="home_welcome_title">欢迎来到 EnglishFlow（Phase 0 基础框架）</string>
+    <string name="home_welcome_body">所有学习统计均严格读取本地 Room 数据库，当前暂无学习记录（不会显示伪造数据）。您可以先配置个人 AI 服务商，或浏览已接入的合法内容来源。</string>
+    <string name="home_empty_contents">暂无最近学习内容。后续阶段将支持从 Gutenberg、Wikimedia、LibriVox 同步并阅读。</string>
+    <string name="home_empty_sessions">暂无学习记录，完成阅读、听力或词汇复习后将自动记录真实学习时长。</string>
+
+    <!-- Movies -->
+    <string name="movies_title">影视英语</string>
+    <string name="movies_empty_title">影视播放模块（基础框架已就绪）</string>
+    <string name="movies_empty_body">已接入 Media3 播放器桥接接口与视频 Provider 规范。处于安全与版权合规要求，不解析未授权商业视频流。</string>
+    <string name="movies_roadmap_title">后续扩展规划</string>
+
+    <!-- Reading -->
+    <string name="reading_title">英语阅读</string>
+    <string name="reading_filter_all">全部等级</string>
+    <string name="reading_empty_title">暂无本地缓存文章</string>
+    <string name="reading_empty_body">当前已配置合法公开资源适配器（Project Gutenberg、Wikimedia 等），真实文章阅读器与在线目录拉取将在 Phase 1 开放。</string>
+    <string name="reading_sources_title">已注册阅读内容源</string>
+
+    <!-- Listening -->
+    <string name="listening_title">英语听力</string>
+    <string name="listening_empty_title">暂无本地音频课程</string>
+    <string name="listening_empty_body">已预留 Media3 音频播放、逐句字幕同步与听写统计接口，真实在线音频浏览将在 Phase 1/2 开放。</string>
+    <string name="listening_sources_title">已注册听力内容源</string>
+
+    <!-- Vocabulary -->
+    <string name="vocabulary_title">单词学习</string>
+    <string name="vocabulary_stat_total">总词数：%1$d</string>
+    <string name="vocabulary_stat_due">待复习：%1$d</string>
+    <string name="vocabulary_stat_favorite">已收藏：%1$d</string>
+    <string name="vocabulary_filter_all">全部</string>
+    <string name="vocabulary_filter_due">待复习</string>
+    <string name="vocabulary_filter_favorite">收藏</string>
+    <string name="vocabulary_empty_title">本地词库为空</string>
+    <string name="vocabulary_empty_body">Room 词库表与 SM-2 复习调度器已就绪，将在 Phase 1 接入词典查词与每日复习流程。</string>
+
+    <!-- AI Tutor -->
+    <string name="ai_tutor_title">AI 导师</string>
+    <string name="ai_tutor_current_provider">当前路由服务</string>
+    <string name="ai_tutor_no_provider">尚未配置可用的 LLM 服务商，请先前往设置中心添加。</string>
+    <string name="ai_tutor_configure_cta">前往配置 AI 服务</string>
+    <string name="ai_tutor_phase_notice">AI 对话、角色扮演、语法纠错与表达优化接口已预留，完整交互界面将于 Phase 3 上线。</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">学习统计</string>
+    <string name="statistics_total_study">累计学习时长</string>
+    <string name="statistics_words_reviewed">累计复习次数</string>
+    <string name="statistics_readings_done">已完成阅读</string>
+    <string name="statistics_errors_count">记录错误数</string>
+    <string name="statistics_empty_title">暂无历史统计趋势</string>
+    <string name="statistics_empty_body">开始真实学习后，每日学习趋势图表与语法错误分布将基于本地数据生成。</string>
+
+    <!-- My & Settings -->
+    <string name="my_title">个人中心</string>
+    <string name="my_profile_title">个人学习档案（本地优先）</string>
+    <string name="my_profile_subtitle">所有学习数据优先保存在本机 Room 与 DataStore 中。</string>
+    <string name="my_entry_stats">学习统计总览</string>
+    <string name="my_entry_ai_tutor">AI 英语导师</string>
+    <string name="my_entry_ai_providers">AI 服务商与模型配置</string>
+    <string name="my_entry_general_settings">学习目标与界面设置</string>
+    <string name="my_entry_content_sources">在线内容源管理</string>
+
+    <string name="settings_title">设置中心</string>
+    <string name="settings_daily_goal">每日学习目标（分钟）</string>
+    <string name="settings_daily_review">每日复习单词目标</string>
+    <string name="settings_theme">界面外观</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色模式</string>
+    <string name="settings_theme_dark">深色模式</string>
+    <string name="settings_language">界面语言</string>
+    <string name="settings_saved_feedback">设置已保存到本地</string>
+
+    <string name="ai_providers_title">AI 服务商管理</string>
+    <string name="ai_providers_empty_title">尚未添加 AI 服务商</string>
+    <string name="ai_providers_empty_body">支持 OpenAI 兼容接口（LLM / STT / TTS），您的 API Key 将通过 Android Keystore 加密保存在本地。</string>
+    <string name="ai_providers_security_title">密钥安全说明</string>
+    <string name="ai_providers_security_body">API Key 不会写入源码、Git 或普通日志，并由 Android Keystore AES-256-GCM 加密保护。但请了解：任何客户端本地存储的密钥都无法实现绝对防逆向保护，建议为个人设备配置有额度上限的专用密钥。</string>
+    <string name="ai_provider_editor_add_title">添加 AI 服务商</string>
+    <string name="ai_provider_editor_edit_title">编辑 AI 服务商</string>
+    <string name="ai_provider_field_name">服务商名称</string>
+    <string name="ai_provider_field_url">Base URL（如 https://api.openai.com/v1/）</string>
+    <string name="ai_provider_field_key">API Key（留空则保持原密钥）</string>
+    <string name="ai_provider_field_model">Model ID（支持手动输入）</string>
+    <string name="ai_provider_field_timeout">超时秒数（5-300）</string>
+    <string name="ai_provider_field_max_tokens">Max Tokens</string>
+    <string name="ai_provider_field_temperature">Temperature（0.0-2.0）</string>
+    <string name="ai_provider_field_custom_params">自定义请求参数（JSON）</string>
+    <string name="ai_provider_action_fetch_models">获取模型列表</string>
+    <string name="ai_provider_action_test_connection">测试连接</string>
+    <string name="ai_provider_slots_title">各功能指定模型</string>
+
+    <string name="content_sources_title">在线内容源</string>
+
+    <!-- Phase 1: Reading & Reader -->
+    <string name="reading_search_hint">搜索英文书名、作者或百科文章</string>
+    <string name="reading_sync_button">同步/搜索</string>
+    <string name="reading_level_unknown">未分级</string>
+    <string name="reading_level_ai_tag">%1$s (AI估算)</string>
+    <string name="reading_cached_badge">已缓存正文</string>
+    <string name="reading_metadata_badge">在线目录</string>
+    <string name="reading_filter_favorites">收藏</string>
+    <string name="reading_filter_recent">最近阅读</string>
+    <string name="reading_filter_all_sources">全部来源</string>
+    <string name="reader_title_fallback">英语阅读器</string>
+    <string name="reader_translate_full">全文翻译</string>
+    <string name="reader_settings">阅读设置</string>
+    <string name="reader_font_size">字号 %1$d sp</string>
+    <string name="reader_line_spacing">行距 %1$.1fx</string>
+    <string name="reader_ai_generated_badge">AI 生成内容</string>
+    <string name="reader_ai_cancel">取消请求</string>
+    <string name="reader_ai_save_note">保存到本地笔记</string>
+    <string name="reader_word_add_vocab">加入生词本</string>
+    <string name="reader_word_saved_vocab">已加入生词本</string>
+    <string name="reader_word_ai_explain">AI 详细解释</string>
+    <string name="audio_source_human">真人发音</string>
+    <string name="audio_source_human_cached">真人发音（已缓存）</string>
+    <string name="audio_source_tts">系统合成语音 (TTS)</string>
+
+    <!-- Phase 1: Vocabulary Review -->
+    <string name="vocab_review_start">开始今日复习</string>
+    <string name="vocab_review_extra">额外练习</string>
+    <string name="vocab_review_title">每日智能复习</string>
+    <string name="vocab_review_show_answer">查看释义与例句</string>
+    <string name="vocab_review_again">Again\n完全不认识</string>
+    <string name="vocab_review_hard">Hard\n困难</string>
+    <string name="vocab_review_good">Good\n一般</string>
+    <string name="vocab_review_easy">Easy\n简单</string>
+    <string name="vocab_review_done_title">今日复习已完成！</string>
+    <string name="vocab_ai_mnemonic">生成 AI 助记</string>
+    <string name="vocab_lookup_placeholder">输入英文单词查询并加入词库</string>
+</resources>

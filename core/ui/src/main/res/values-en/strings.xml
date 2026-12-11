@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EnglishFlow</string>
+    <string name="cd_navigate_back">Back</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_reading">Reading</string>
+    <string name="nav_listening">Listening</string>
+    <string name="nav_vocabulary">Vocab</string>
+    <string name="nav_my">My</string>
+
+    <string name="state_loading_default">Loading local data…</string>
+    <string name="state_error_title">Something went wrong</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="badge_in_development">In Dev</string>
+    <string name="badge_phase_1">Phase 1</string>
+    <string name="badge_phase_2">Phase 2</string>
+    <string name="badge_phase_3">Phase 3</string>
+    <string name="badge_web_only">Official Web Only</string>
+
+    <string name="home_title">EnglishFlow</string>
+    <string name="home_subtitle">Personal English learning powered by real resources &amp; BYO AI</string>
+    <string name="home_today_study_label">Today Study Time</string>
+    <string name="home_daily_goal_label">Daily goal %1$d min</string>
+    <string name="home_streak_label">Streak</string>
+    <string name="home_streak_value">%1$d days</string>
+    <string name="home_due_words_label">Due Reviews</string>
+    <string name="home_due_words_value">%1$d words</string>
+    <string name="home_vocab_total">Local deck %1$d words</string>
+    <string name="home_progress_label">Daily goal progress %1$d%%</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_quick_ai_tutor">AI Tutor</string>
+    <string name="home_quick_ai_config">AI Config</string>
+    <string name="home_quick_statistics">Statistics</string>
+    <string name="home_quick_sources">Content Sources</string>
+    <string name="home_recent_contents">Recent Contents</string>
+    <string name="home_recent_sessions">Recent Sessions</string>
+    <string name="home_welcome_title">Welcome to EnglishFlow (Phase 0 Foundation)</string>
+    <string name="home_welcome_body">All metrics read directly from your local Room database with zero fake data. Configure an AI provider or inspect registered public content sources to get started.</string>
+    <string name="home_empty_contents">No recent content yet. Reading, audio, and video items will appear here in upcoming phases.</string>
+    <string name="home_empty_sessions">No study sessions recorded yet. Real study time will be tracked automatically.</string>
+
+    <string name="movies_title">Movies</string>
+    <string name="movies_empty_title">Movies Module (Foundation Ready)</string>
+    <string name="movies_empty_body">Media3 playback bridge and provider boundaries are ready. Unauthorized stream extraction is strictly disallowed.</string>
+    <string name="movies_roadmap_title">Planned Capabilities</string>
+
+    <string name="reading_title">Reading</string>
+    <string name="reading_filter_all">All Levels</string>
+    <string name="reading_empty_title">No cached articles yet</string>
+    <string name="reading_empty_body">Compliant adapters (Project Gutenberg, Wikimedia, etc.) are registered. Full reader and live catalog fetch arrive in Phase 1.</string>
+    <string name="reading_sources_title">Registered Reading Providers</string>
+
+    <string name="listening_title">Listening</string>
+    <string name="listening_empty_title">No cached audio yet</string>
+    <string name="listening_empty_body">Media3 audio playback, sentence stepping, and dictation contracts are reserved for Phase 1/2.</string>
+    <string name="listening_sources_title">Registered Audio Providers</string>
+
+    <string name="vocabulary_title">Vocabulary</string>
+    <string name="vocabulary_stat_total">Total: %1$d</string>
+    <string name="vocabulary_stat_due">Due: %1$d</string>
+    <string name="vocabulary_stat_favorite">Saved: %1$d</string>
+    <string name="vocabulary_filter_all">All</string>
+    <string name="vocabulary_filter_due">Due</string>
+    <string name="vocabulary_filter_favorite">Favorites</string>
+    <string name="vocabulary_empty_title">Vocabulary deck is empty</string>
+    <string name="vocabulary_empty_body">Room vocabulary schema and SM-2 scheduler are ready. Dictionary lookup and review sessions unlock in Phase 1.</string>
+
+    <string name="ai_tutor_title">AI Tutor</string>
+    <string name="ai_tutor_current_provider">Routed AI Service</string>
+    <string name="ai_tutor_no_provider">No enabled LLM provider configured yet. Add one in Settings.</string>
+    <string name="ai_tutor_configure_cta">Configure AI Provider</string>
+    <string name="ai_tutor_phase_notice">AI chat, roleplay, grammar correction, and expression coaching interfaces are reserved for Phase 3.</string>
+
+    <string name="statistics_title">Statistics</string>
+    <string name="statistics_total_study">Total Study</string>
+    <string name="statistics_words_reviewed">Reviews Done</string>
+    <string name="statistics_readings_done">Readings Done</string>
+    <string name="statistics_errors_count">Error Records</string>
+    <string name="statistics_empty_title">No trend history yet</string>
+    <string name="statistics_empty_body">Daily learning charts and grammar error insights will populate as you record study sessions.</string>
+
+    <string name="my_title">My</string>
+    <string name="my_profile_title">Personal Learning Hub (Local-First)</string>
+    <string name="my_profile_subtitle">All core learning data stays locally in Room &amp; DataStore.</string>
+    <string name="my_entry_stats">Learning Statistics</string>
+    <string name="my_entry_ai_tutor">AI English Tutor</string>
+    <string name="my_entry_ai_providers">AI Providers &amp; Models</string>
+    <string name="my_entry_general_settings">Goals &amp; Appearance</string>
+    <string name="my_entry_content_sources">Online Content Sources</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_daily_goal">Daily Study Goal (minutes)</string>
+    <string name="settings_daily_review">Daily Vocabulary Review Target</string>
+    <string name="settings_theme">Theme Mode</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language">UI Language</string>
+    <string name="settings_saved_feedback">Settings saved locally</string>
+
+    <string name="ai_providers_title">AI Providers</string>
+    <string name="ai_providers_empty_title">No AI providers configured</string>
+    <string name="ai_providers_empty_body">Supports OpenAI-compatible LLM, STT, and TTS endpoints. API keys are encrypted locally with Android Keystore.</string>
+    <string name="ai_providers_security_title">API Key Security Notice</string>
+    <string name="ai_providers_security_body">API keys are never written to source code, Git, or plain logs, and are encrypted with Android Keystore AES-256-GCM. However, client-side secrets cannot achieve absolute reverse-engineering immunity on rooted devices. Use dedicated personal keys with spend caps.</string>
+    <string name="ai_provider_editor_add_title">Add AI Provider</string>
+    <string name="ai_provider_editor_edit_title">Edit AI Provider</string>
+    <string name="ai_provider_field_name">Provider Name</string>
+    <string name="ai_provider_field_url">Base URL (e.g. https://api.openai.com/v1/)</string>
+    <string name="ai_provider_field_key">API Key (leave blank to keep existing)</string>
+    <string name="ai_provider_field_model">Model ID (manual input supported)</string>
+    <string name="ai_provider_field_timeout">Timeout (seconds, 5-300)</string>
+    <string name="ai_provider_field_max_tokens">Max Tokens</string>
+    <string name="ai_provider_field_temperature">Temperature (0.0-2.0)</string>
+    <string name="ai_provider_field_custom_params">Custom Request Params (JSON)</string>
+    <string name="ai_provider_action_fetch_models">Fetch Models</string>
+    <string name="ai_provider_action_test_connection">Test Connection</string>
+    <string name="ai_provider_slots_title">Per-Feature Model Assignments</string>
+
+    <string name="content_sources_title">Online Content Sources</string>
+
+    <!-- Phase 1: Reading & Reader -->
+    <string name="reading_search_hint">Search English books, authors, or Wikipedia</string>
+    <string name="reading_sync_button">Sync / Search</string>
+    <string name="reading_level_unknown">Unrated</string>
+    <string name="reading_level_ai_tag">%1$s (AI Est.)</string>
+    <string name="reading_cached_badge">Cached Offline</string>
+    <string name="reading_metadata_badge">Online Catalog</string>
+    <string name="reading_filter_favorites">Favorites</string>
+    <string name="reading_filter_recent">Recent</string>
+    <string name="reading_filter_all_sources">All Sources</string>
+    <string name="reader_title_fallback">English Reader</string>
+    <string name="reader_translate_full">Translate All</string>
+    <string name="reader_settings">Reader Settings</string>
+    <string name="reader_font_size">Font %1$d sp</string>
+    <string name="reader_line_spacing">Spacing %1$.1fx</string>
+    <string name="reader_ai_generated_badge">AI Generated</string>
+    <string name="reader_ai_cancel">Cancel</string>
+    <string name="reader_ai_save_note">Save Note</string>
+    <string name="reader_word_add_vocab">Add to Vocabulary</string>
+    <string name="reader_word_saved_vocab">Saved to Deck</string>
+    <string name="reader_word_ai_explain">AI Explain</string>
+    <string name="audio_source_human">Human Audio</string>
+    <string name="audio_source_human_cached">Human Audio (Cached)</string>
+    <string name="audio_source_tts">System TTS</string>
+
+    <!-- Phase 1: Vocabulary Review -->
+    <string name="vocab_review_start">Start Today\'s Review</string>
+    <string name="vocab_review_extra">Extra Practice</string>
+    <string name="vocab_review_title">Daily Smart Review</string>
+    <string name="vocab_review_show_answer">Show Meaning &amp; Examples</string>
+    <string name="vocab_review_again">Again</string>
+    <string name="vocab_review_hard">Hard</string>
+    <string name="vocab_review_good">Good</string>
+    <string name="vocab_review_easy">Easy</string>
+    <string name="vocab_review_done_title">Today\'s review is complete!</string>
+    <string name="vocab_ai_mnemonic">AI Mnemonic</string>
+    <string name="vocab_lookup_placeholder">Look up an English word to add</string>
+</resources>
